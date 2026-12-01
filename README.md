@@ -1,3 +1,5 @@
+> **This repository has moved.** Since December 2026 oda-externaldependencies is developed at Amplía's GitLab (`gitlab.amplia.es/ODA/oda-externaldependencies`). This copy is archived and no longer updated.
+
 # ODA External Dependencies
 
 This repository contains wrapper projects to ease the cross-compilation of ODA external dependencies requiring with native code.
